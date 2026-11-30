@@ -1,13 +1,11 @@
 {
-  "checked_at": "2026-11-30T20:09:58.394710+00:00",
+  "checked_at": "2026-11-30T21:39:42.609542+00:00",
   "expected_session": "2026-11-30",
   "last_valid_session": "2026-11-30",
   "status": "VALID",
   "download_status": "complete",
   "date_valid": true,
-  "warnings": {
-    "stock_openapi": "STOCK_DAY_ALL 2026-11-27; expected 2026-11-30"
-  },
-  "source_stock_session": "2026-11-27",
-  "published_stock_source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261130"
+  "warnings": {},
+  "source_stock_session": "2026-11-30",
+  "published_stock_source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 }
