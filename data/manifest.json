@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-30T22:28:20.052547+00:00",
+  "fetched_at_utc": "2026-12-01T04:50:22.092924+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -30,10 +30,11 @@
     "taifex_putcall": {
       "status": "ok",
       "date": "2026-11-30",
-      "url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F11%2F30&queryEndDate=2026%2F11%2F30"
+      "url": "https://openapi.taifex.com.tw/v1/PutCallRatio"
     },
     "taifex_futures": {
-      "status": "failed",
+      "status": "ok",
+      "records": 66,
       "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate"
     },
     "twse_foreign": {
@@ -376,7 +377,5 @@
       "required": 21
     }
   },
-  "errors": {
-    "taifex_futures": "Expecting value: line 1 column 1 (char 0)"
-  }
+  "errors": {}
 }
