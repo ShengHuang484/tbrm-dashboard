@@ -1,13 +1,83 @@
 {
-  "latest_index_date": "2026-11-30",
+  "latest_index_date": "2026-12-15",
   "attempts": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-15",
+      "status": "failed",
+      "message": "TWSE dated margin unavailable: exchangeReport: no_report (很抱歉，沒有符合條件的資料); rwd/zh/marginTrading: no_report (很抱歉，沒有符合條件的資料)",
+      "routes": [
+        {
+          "route": "exchangeReport",
+          "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261215",
+          "response_url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261215",
+          "status": "no_report",
+          "official_status": "很抱歉，沒有符合條件的資料",
+          "message": "很抱歉，沒有符合條件的資料"
+        },
+        {
+          "route": "rwd/zh/marginTrading",
+          "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=ALL&date=20261215",
+          "response_url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=ALL&date=20261215",
+          "status": "no_report",
+          "official_status": "很抱歉，沒有符合條件的資料",
+          "message": "很抱歉，沒有符合條件的資料"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
       "status": "ok",
-      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261130"
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261214"
+    },
+    {
+      "date": "2026-12-11",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261211"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261210"
+    },
+    {
+      "date": "2026-12-09",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261209"
+    },
+    {
+      "date": "2026-12-08",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261208"
+    },
+    {
+      "date": "2026-12-07",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261207"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261204"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261203"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261202"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261201"
     }
   ],
-  "valid_days": 21,
+  "valid_days": 20,
   "required_days": 21,
-  "missing": []
+  "missing": [
+    "2026-12-15"
+  ]
 }

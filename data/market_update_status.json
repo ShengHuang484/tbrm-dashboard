@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-15T06:33:45.273416+00:00",
+  "checked_at": "2026-12-15T10:55:34.937411+00:00",
   "expected_session": "2026-12-15",
-  "last_valid_session": "2026-11-30",
-  "status": "STALE",
-  "download_status": "not_started",
-  "date_valid": false,
+  "last_valid_session": "2026-12-15",
+  "status": "PARTIAL",
+  "download_status": "partial",
+  "date_valid": true,
   "warnings": {
-    "market_refresh": "TWSE report has not verified 2026-12-15; latest=2026-12-14"
-  }
+    "stock_openapi": "STOCK_DAY_ALL 2026-12-14; expected 2026-12-15",
+    "margin_maintenance": "TWSE dated margin unavailable: exchangeReport: no_report (很抱歉，沒有符合條件的資料); rwd/zh/marginTrading: no_report (很抱歉，沒有符合條件的資料)",
+    "twse_dated_margin": "TWSE dated margin unavailable: exchangeReport: no_report (很抱歉，沒有符合條件的資料); rwd/zh/marginTrading: no_report (很抱歉，沒有符合條件的資料)",
+    "margin_calendar_check": "歷史資料缺漏 2026-12-15"
+  },
+  "source_stock_session": "2026-12-14",
+  "published_stock_source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261215"
 }
