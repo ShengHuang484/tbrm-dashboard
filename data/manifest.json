@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-15T10:55:39.783569+00:00",
+  "fetched_at_utc": "2026-12-15T17:32:02.423813+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -313,18 +313,96 @@
       "records": 252
     },
     "twse_dated_margin": {
-      "status": "partial",
-      "missing": [
-        "2026-12-15"
-      ],
+      "status": "ok",
+      "missing": [],
       "required": 21,
-      "date": "2026-12-14",
-      "errors": {
-        "2026-12-15": "TWSE dated margin unavailable: exchangeReport: no_report (很抱歉，沒有符合條件的資料); rwd/zh/marginTrading: no_report (很抱歉，沒有符合條件的資料)"
-      }
+      "date": "2026-12-15",
+      "errors": {}
     },
     "margin_maintenance": {
-      "status": "failed"
+      "status": "ok",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261215",
+      "date": "2026-12-15",
+      "ratio": 146.66413032998096,
+      "matched_securities": 1252,
+      "provisional": true,
+      "fallback_prices": {
+        "1203": {
+          "date": "2026-12-14",
+          "price": "38.80",
+          "lots": "5",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "1418": {
+          "date": "2026-12-14",
+          "price": "18.00",
+          "lots": "840",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "1453": {
+          "date": "2026-12-14",
+          "price": "9.96",
+          "lots": "865",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "1454": {
+          "date": "2026-12-14",
+          "price": "11.90",
+          "lots": "2702",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "4999": {
+          "date": "2026-12-14",
+          "price": "13.10",
+          "lots": "299",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "5546": {
+          "date": "2026-12-14",
+          "price": "12.00",
+          "lots": "28",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "6108": {
+          "date": "2026-12-09",
+          "price": "33.60",
+          "lots": "3334",
+          "age_days": 6,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "6141": {
+          "date": "2026-12-09",
+          "price": "26.75",
+          "lots": "27",
+          "age_days": 6,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        }
+      },
+      "fallback_value_pct": 0.028229310356408747,
+      "extended_gap_codes": [],
+      "price_basis_verified": false
     },
     "breadth_history": {
       "status": "ok",
@@ -337,14 +415,10 @@
       "errors": {}
     },
     "margin_calendar_check": {
-      "status": "partial",
-      "missing": [
-        "2026-12-15"
-      ],
+      "status": "ok",
+      "missing": [],
       "required": 21
     }
   },
-  "errors": {
-    "margin_maintenance": "TWSE dated margin unavailable: exchangeReport: no_report (很抱歉，沒有符合條件的資料); rwd/zh/marginTrading: no_report (很抱歉，沒有符合條件的資料)"
-  }
+  "errors": {}
 }
