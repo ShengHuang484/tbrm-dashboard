@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T10:30:57.603137+00:00",
+  "fetched_at_utc": "2026-12-16T17:28:02.376424+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -313,15 +313,11 @@
       "records": 253
     },
     "twse_dated_margin": {
-      "status": "partial",
-      "missing": [
-        "2026-12-16"
-      ],
+      "status": "ok",
+      "missing": [],
       "required": 21,
-      "date": "2026-12-15",
-      "errors": {
-        "2026-12-16": "TWSE dated margin unavailable: exchangeReport: no_report (很抱歉，沒有符合條件的資料); rwd/zh/marginTrading: no_report (很抱歉，沒有符合條件的資料)"
-      }
+      "date": "2026-12-16",
+      "errors": {}
     },
     "margin_maintenance": {
       "status": "failed"
@@ -337,14 +333,12 @@
       "errors": {}
     },
     "margin_calendar_check": {
-      "status": "partial",
-      "missing": [
-        "2026-12-16"
-      ],
+      "status": "ok",
+      "missing": [],
       "required": 21
     }
   },
   "errors": {
-    "margin_maintenance": "TWSE dated margin unavailable: exchangeReport: no_report (很抱歉，沒有符合條件的資料); rwd/zh/marginTrading: no_report (很抱歉，沒有符合條件的資料)"
+    "margin_maintenance": "historical price share exceeds 0.1%: 0.003207492666040126843589609197"
   }
 }
