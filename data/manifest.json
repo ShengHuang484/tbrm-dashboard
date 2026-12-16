@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-15T17:32:02.423813+00:00",
+  "fetched_at_utc": "2026-12-16T02:30:51.118969+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -9,12 +9,12 @@
     "twse_stocks": {
       "status": "ok",
       "records": 1400,
-      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261215",
+      "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
       "date": "2026-12-15"
     },
     "twse_margin": {
       "status": "ok",
-      "records": 1320,
+      "records": 1321,
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/MI_MARGN"
     },
     "twse_breadth": {
@@ -30,7 +30,7 @@
     "taifex_putcall": {
       "status": "ok",
       "date": "2026-12-15",
-      "url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F12%2F15&queryEndDate=2026%2F12%2F15"
+      "url": "https://openapi.taifex.com.tw/v1/PutCallRatio"
     },
     "taifex_futures": {
       "status": "ok",
