@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-17T14:14:27.988198+00:00",
+  "fetched_at_utc": "2026-12-17T15:21:16.544854+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -33,7 +33,8 @@
       "url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F12%2F17&queryEndDate=2026%2F12%2F17"
     },
     "taifex_futures": {
-      "status": "failed",
+      "status": "ok",
+      "records": 66,
       "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate"
     },
     "twse_foreign": {
@@ -410,7 +411,5 @@
       "required": 21
     }
   },
-  "errors": {
-    "taifex_futures": "The read operation timed out"
-  }
+  "errors": {}
 }
