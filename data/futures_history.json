@@ -43,5 +43,10 @@
   {
     "date": "2026-12-16",
     "net": -99571
+  },
+  {
+    "date": "2026-12-17",
+    "net": -101935,
+    "source_url": "https://www.taifex.com.tw/cht/3/futContractsDate?doQuery=1&queryType=1&queryDate=2026%2F12%2F17"
   }
 ]

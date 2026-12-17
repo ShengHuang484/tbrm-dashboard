@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-17T03:50:36.296004+00:00",
-  "expected_session": "2026-12-16",
-  "last_valid_session": "2026-12-16",
-  "status": "PARTIAL",
-  "download_status": "partial",
+  "checked_at": "2026-12-17T13:37:14.403189+00:00",
+  "expected_session": "2026-12-17",
+  "last_valid_session": "2026-12-17",
+  "status": "VALID",
+  "download_status": "complete",
   "date_valid": true,
   "warnings": {
-    "margin_maintenance": "historical price share exceeds 0.1%: 0.003207492666040126843589609197"
+    "stock_openapi": "STOCK_DAY_ALL 2026-12-16; expected 2026-12-17"
   },
   "source_stock_session": "2026-12-16",
-  "published_stock_source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
+  "published_stock_source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261217"
 }
