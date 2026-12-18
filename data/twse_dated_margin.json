@@ -243,5 +243,10 @@
     "date": "2026-12-17",
     "balance_1000_twd": 424526530.0,
     "source_url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261217"
+  },
+  {
+    "date": "2026-12-18",
+    "balance_1000_twd": 421964389.0,
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261218"
   }
 ]
