@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T15:17:37.217980+00:00",
+  "checked_at": "2026-12-18T15:43:52.645371+00:00",
   "expected_session": "2026-12-18",
   "last_valid_session": "2026-12-18",
   "status": "PARTIAL",
@@ -7,7 +7,7 @@
   "date_valid": true,
   "warnings": {
     "stock_openapi": "STOCK_DAY_ALL 2026-12-17; expected 2026-12-18",
-    "tpex_index": "HTTP Error 525: <none>"
+    "new_low": "HTTP Error 307: Temporary Redirect"
   },
   "source_stock_session": "2026-12-17",
   "published_stock_source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261218"
