@@ -1,10 +1,10 @@
 {
-  "latest_index_date": "2026-12-18",
+  "latest_index_date": "2026-12-21",
   "attempts": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "status": "ok",
-      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261218"
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261221"
     }
   ],
   "valid_days": 21,
