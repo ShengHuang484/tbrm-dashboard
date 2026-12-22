@@ -4,7 +4,7 @@
     {
       "date": "2026-12-22",
       "status": "ok",
-      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=ALL&date=20261222"
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261222"
     }
   ],
   "valid_days": 21,

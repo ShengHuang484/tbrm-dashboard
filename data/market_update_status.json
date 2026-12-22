@@ -1,13 +1,12 @@
 {
-  "checked_at": "2026-12-22T14:28:58.203218+00:00",
+  "checked_at": "2026-12-22T14:55:45.772996+00:00",
   "expected_session": "2026-12-22",
   "last_valid_session": "2026-12-22",
-  "status": "PARTIAL",
-  "download_status": "partial",
+  "status": "VALID",
+  "download_status": "complete",
   "date_valid": true,
   "warnings": {
-    "stock_openapi": "STOCK_DAY_ALL 2026-12-21; expected 2026-12-22",
-    "tpex_index": "<urlopen error timed out>"
+    "stock_openapi": "STOCK_DAY_ALL 2026-12-21; expected 2026-12-22"
   },
   "source_stock_session": "2026-12-21",
   "published_stock_source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261222"

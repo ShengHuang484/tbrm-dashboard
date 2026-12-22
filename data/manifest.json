@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-22T14:29:01.641600+00:00",
+  "fetched_at_utc": "2026-12-22T14:55:50.647694+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -23,7 +23,8 @@
       "url": "https://openapi.twse.com.tw/v1/opendata/twtazu_od"
     },
     "tpex_index": {
-      "status": "failed",
+      "status": "ok",
+      "records": 16,
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_index"
     },
     "taifex_putcall": {
@@ -326,7 +327,7 @@
     },
     "margin_maintenance": {
       "status": "ok",
-      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=ALL&date=20261222",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261222",
       "date": "2026-12-22",
       "ratio": 158.99113772465645,
       "matched_securities": 1253,
@@ -425,7 +426,5 @@
       "required": 21
     }
   },
-  "errors": {
-    "tpex_index": "<urlopen error timed out>"
-  }
+  "errors": {}
 }
