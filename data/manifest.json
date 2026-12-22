@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-22T04:47:08.190923+00:00",
+  "fetched_at_utc": "2026-12-22T14:29:01.641600+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -8,9 +8,9 @@
     },
     "twse_stocks": {
       "status": "ok",
-      "records": 1405,
-      "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
-      "date": "2026-12-21"
+      "records": 1406,
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261222",
+      "date": "2026-12-22"
     },
     "twse_margin": {
       "status": "ok",
@@ -23,14 +23,13 @@
       "url": "https://openapi.twse.com.tw/v1/opendata/twtazu_od"
     },
     "tpex_index": {
-      "status": "ok",
-      "records": 15,
+      "status": "failed",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_index"
     },
     "taifex_putcall": {
       "status": "ok",
-      "date": "2026-12-21",
-      "url": "https://openapi.taifex.com.tw/v1/PutCallRatio"
+      "date": "2026-12-22",
+      "url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F12%2F22&queryEndDate=2026%2F12%2F22"
     },
     "taifex_futures": {
       "status": "ok",
@@ -44,16 +43,16 @@
     },
     "twse_dated_breadth": {
       "status": "ok",
-      "date": "2026-12-21",
-      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261221&type=MS"
+      "date": "2026-12-22",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261222&type=MS"
     },
     "taifex_vix": {
       "status": "ok",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "url": "https://www.taifex.com.tw/file/taifex/Dailydownload/vix/log2data/202612new.txt"
     },
     "new_low": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "method": "raw_close_proxy",
       "valid_days": 262,
       "required_days": 262,
@@ -64,15 +63,14 @@
       "status": "research_only",
       "adjustment_status": "unverified",
       "score_eligible": false,
-      "eligible": 938,
-      "latest_stock_count": 1091,
-      "coverage": 0.85976,
+      "eligible": 939,
+      "latest_stock_count": 1088,
+      "coverage": 0.86305,
       "cohort_method": "fixed_262_day_complete_history",
       "cohort_bias_warning": "Excludes IPOs, delisted and securities without all 262 closes",
       "corporate_action_verified": false,
       "corporate_action_method": "none; daily price jumps are only screening flags",
       "window_dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
@@ -81,7 +79,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "window_jump_flagged_securities": 2,
       "window_jump_samples": {
@@ -99,7 +98,6 @@
         ]
       },
       "latest_10_daily_universe_counts": [
-        1083,
         1086,
         1084,
         1089,
@@ -108,14 +106,14 @@
         1089,
         1086,
         1093,
-        1091
+        1091,
+        1088
       ],
       "minimum_daily_universe_count": 1056,
       "price_adjustment_validation_required": true,
       "dynamic_universe_research_only": {
         "method": "daily_252_prior_closes; strict new low; unadjusted",
         "counts": [
-          13,
           23,
           6,
           111,
@@ -124,10 +122,10 @@
           52,
           30,
           12,
-          4
+          4,
+          6
         ],
         "eligible_stock_counts": [
-          947,
           947,
           947,
           947,
@@ -136,10 +134,10 @@
           943,
           942,
           943,
+          943,
           943
         ],
         "missing_lookback_counts": [
-          136,
           139,
           137,
           142,
@@ -148,10 +146,10 @@
           146,
           144,
           150,
-          148
+          148,
+          145
         ],
         "coverage_by_day": [
-          0.87442,
           0.87201,
           0.87362,
           0.86961,
@@ -160,7 +158,8 @@
           0.86593,
           0.8674,
           0.86276,
-          0.86434
+          0.86434,
+          0.86673
         ],
         "minimum_coverage": 0.86276,
         "eligible_count_range": 6,
@@ -292,7 +291,6 @@
         ]
       },
       "counts": [
-        13,
         23,
         6,
         108,
@@ -301,12 +299,13 @@
         52,
         30,
         12,
-        4
+        4,
+        6
       ],
-      "previous_avg": 48.4,
-      "recent_avg": 48.8,
-      "decline_pct": -0.8264462809917326,
-      "proxy_points_not_scored": 0,
+      "previous_avg": 75.0,
+      "recent_avg": 20.8,
+      "decline_pct": 72.26666666666667,
+      "proxy_points_not_scored": 5,
       "blocking_reasons": [
         "Unadjusted close prices: dividends, rights, splits and capital reductions unverified",
         "Fixed-cohort survivorship/coverage bias not resolved",
@@ -315,62 +314,98 @@
     },
     "index_history": {
       "status": "ok",
-      "date": "2026-12-21",
-      "records": 256
+      "date": "2026-12-22",
+      "records": 257
     },
     "twse_dated_margin": {
       "status": "ok",
       "missing": [],
       "required": 21,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "errors": {}
     },
     "margin_maintenance": {
       "status": "ok",
-      "url": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=json&selectType=ALL&date=20261221",
-      "date": "2026-12-21",
-      "ratio": 162.5517091078797,
-      "matched_securities": 1254,
+      "url": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=ALL&date=20261222",
+      "date": "2026-12-22",
+      "ratio": 158.99113772465645,
+      "matched_securities": 1253,
       "provisional": true,
       "fallback_prices": {
-        "00681R": {
-          "date": "2026-12-18",
-          "price": "22.36",
-          "lots": "3",
-          "age_days": 3,
+        "00651R": {
+          "date": "2026-12-21",
+          "price": "5.85",
+          "lots": "1353",
+          "age_days": 1,
           "source": "TWSE MI_INDEX",
           "basis_verified": false,
           "reason": "missing same-day close"
         },
-        "1418": {
-          "date": "2026-12-18",
-          "price": "17.40",
-          "lots": "840",
-          "age_days": 3,
+        "00656R": {
+          "date": "2026-12-21",
+          "price": "6.60",
+          "lots": "252",
+          "age_days": 1,
           "source": "TWSE MI_INDEX",
           "basis_verified": false,
           "reason": "missing same-day close"
         },
-        "5906": {
-          "date": "2026-12-18",
-          "price": "35.00",
-          "lots": "9",
-          "age_days": 3,
+        "00682U": {
+          "date": "2026-12-21",
+          "price": "21.99",
+          "lots": "1",
+          "age_days": 1,
           "source": "TWSE MI_INDEX",
           "basis_verified": false,
           "reason": "missing same-day close"
         },
-        "00666R": {
-          "date": "2026-12-17",
-          "price": "10.13",
-          "lots": "195",
-          "age_days": 4,
+        "1423": {
+          "date": "2026-12-21",
+          "price": "33.50",
+          "lots": "82",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "1525": {
+          "date": "2026-12-21",
+          "price": "62.10",
+          "lots": "173",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "1583": {
+          "date": "2026-12-21",
+          "price": "44.85",
+          "lots": "46",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "7760": {
+          "date": "2026-12-21",
+          "price": "31.50",
+          "lots": "1",
+          "age_days": 1,
+          "source": "TWSE MI_INDEX",
+          "basis_verified": false,
+          "reason": "missing same-day close"
+        },
+        "8467": {
+          "date": "2026-12-21",
+          "price": "84.30",
+          "lots": "124",
+          "age_days": 1,
           "source": "TWSE MI_INDEX",
           "basis_verified": false,
           "reason": "missing same-day close"
         }
       },
-      "fallback_value_pct": 0.0024626708417559077,
+      "fallback_value_pct": 0.005282476977543928,
       "extended_gap_codes": [],
       "price_basis_verified": false
     },
@@ -390,5 +425,7 @@
       "required": 21
     }
   },
-  "errors": {}
+  "errors": {
+    "tpex_index": "<urlopen error timed out>"
+  }
 }
