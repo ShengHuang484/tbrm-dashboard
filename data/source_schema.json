@@ -1,6 +1,6 @@
 {
   "twse_index": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "日期",
       "指數",
@@ -13,7 +13,7 @@
     "records": 270
   },
   "twse_stocks": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "Code",
       "Name",
@@ -30,7 +30,7 @@
     "records": 1406
   },
   "twse_margin": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "股票代號",
       "股票名稱",
@@ -49,10 +49,10 @@
       "資券互抵",
       "註記"
     ],
-    "records": 1320
+    "records": 1321
   },
   "twse_breadth": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "出表日期",
       "類型",
@@ -67,7 +67,7 @@
     "records": 2
   },
   "tpex_index": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "Date",
       "Open",
@@ -76,10 +76,10 @@
       "Close",
       "Change"
     ],
-    "records": 16
+    "records": 17
   },
   "taifex_putcall": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "Date",
       "PutVolume",
@@ -92,7 +92,7 @@
     "records": 22
   },
   "taifex_futures": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "Date",
       "ContractCode",
@@ -113,7 +113,7 @@
     "records": 66
   },
   "twse_foreign": {
-    "fetched_at_utc": "2026-12-22T20:28:43.681193+00:00",
+    "fetched_at_utc": "2026-12-23T14:12:12.270955+00:00",
     "fields": [
       "單位名稱",
       "買進金額",

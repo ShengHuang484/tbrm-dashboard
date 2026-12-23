@@ -118,5 +118,13 @@
     "down": 522,
     "limit_down": 5,
     "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261222&type=MS"
+  },
+  {
+    "date": "2026-12-23",
+    "up": 187,
+    "limit_up": 13,
+    "down": 830,
+    "limit_down": 26,
+    "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261223&type=MS"
   }
 ]
