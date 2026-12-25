@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-24T20:05:29.868894+00:00",
+  "checked_at": "2026-12-25T03:47:51.790134+00:00",
   "expected_session": "2026-12-24",
   "last_valid_session": "2026-12-24",
-  "status": "VALID",
-  "download_status": "complete",
+  "status": "PARTIAL",
+  "download_status": "rejected_regression",
   "date_valid": true,
   "warnings": {
-    "stock_openapi": "STOCK_DAY_ALL 2026-12-23; expected 2026-12-24"
+    "taifex_vix": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
   },
-  "source_stock_session": "2026-12-23",
-  "published_stock_source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&type=ALLBUT0999&date=20261224"
+  "source_stock_session": "2026-12-24",
+  "published_stock_source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 }
