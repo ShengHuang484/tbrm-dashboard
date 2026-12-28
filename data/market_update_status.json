@@ -1,13 +1,11 @@
 {
-  "checked_at": "2026-12-26T03:45:17.972616+00:00",
+  "checked_at": "2026-12-28T03:49:55.076942+00:00",
   "expected_session": "2026-12-24",
   "last_valid_session": "2026-12-24",
-  "status": "PARTIAL",
-  "download_status": "rejected_regression",
+  "status": "VALID",
+  "download_status": "complete",
   "date_valid": true,
-  "warnings": {
-    "taifex_vix": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
-  },
+  "warnings": {},
   "source_stock_session": "2026-12-24",
   "published_stock_source": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 }
