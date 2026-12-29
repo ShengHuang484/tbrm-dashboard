@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-28",
-  "up": 260,
-  "limit_up": 16,
-  "down": 735,
-  "limit_down": 7,
-  "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261228&type=MS"
+  "date": "2026-12-29",
+  "up": 832,
+  "limit_up": 40,
+  "down": 167,
+  "limit_down": 0,
+  "source_url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261229&type=MS"
 }
