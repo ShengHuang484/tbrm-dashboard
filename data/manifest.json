@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-29T21:25:18.723925+00:00",
+  "fetched_at_utc": "2026-12-30T04:03:02.665506+00:00",
   "sources": {
     "twse_index": {
       "status": "ok",
@@ -30,7 +30,7 @@
     "taifex_putcall": {
       "status": "ok",
       "date": "2026-12-29",
-      "url": "https://www.taifex.com.tw/cht/3/pcRatio?queryStartDate=2026%2F12%2F29&queryEndDate=2026%2F12%2F29"
+      "url": "https://openapi.taifex.com.tw/v1/PutCallRatio"
     },
     "taifex_futures": {
       "status": "ok",
