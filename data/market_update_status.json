@@ -1,11 +1,12 @@
 {
-  "checked_at": "2027-01-01T04:33:13.877714+00:00",
+  "checked_at": "2027-01-01T15:14:02.654374+00:00",
   "expected_session": "2026-12-31",
   "last_valid_session": "2026-12-31",
   "status": "PARTIAL",
   "download_status": "rejected_regression",
   "date_valid": true,
   "warnings": {
+    "tpex_index": "empty or invalid JSON",
     "taifex_vix": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
   },
   "source_stock_session": "2026-12-31",
